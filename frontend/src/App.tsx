@@ -3,6 +3,8 @@ import LoginPage from './features/auth/LoginPage';
 import RegisterPage from './features/auth/RegisterPage';
 import AuthLayout from './components/layout/AuthLayout';
 import ForgotPwdPage from './features/auth/ForgotPwdPage';
+import MainLayout from './components/layout/MainLayout';
+import DashBoard from './features/dashboard/DashBoard';
 
 function App() {
   return (
@@ -13,6 +15,14 @@ function App() {
           <Route  path='/login' element= {<LoginPage/>}/>
           <Route path='/register' element= {<RegisterPage/>}/>
           <Route path='/forgot' element= {<ForgotPwdPage/>}/>
+        </Route>
+
+        <Route element= {<MainLayout/>}>
+          <Route path='/dashboard' element= {<DashBoard/>}/>
+          <Route path='/classes'/>
+          <Route path='/assignments'/>
+          <Route path='/schedule'/>
+          <Route path='/liveroom'/>
         </Route>
       </Routes>
     </BrowserRouter>

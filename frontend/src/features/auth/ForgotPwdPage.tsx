@@ -1,5 +1,3 @@
-
-
 function ForgotPwdPage(){
     return(
         <div className="w-2/3">  
