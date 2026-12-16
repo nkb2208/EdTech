@@ -4,7 +4,8 @@ import RegisterPage from './features/auth/RegisterPage';
 import AuthLayout from './components/layout/AuthLayout';
 import ForgotPwdPage from './features/auth/ForgotPwdPage';
 import MainLayout from './components/layout/MainLayout';
-import DashBoard from './features/dashboard/DashBoard';
+import DashBoard from './features/teacher/dashboard/DashBoard';
+import Classes from './features/teacher/classes/Classes';
 
 function App() {
   return (
@@ -19,7 +20,7 @@ function App() {
 
         <Route element= {<MainLayout/>}>
           <Route path='/dashboard' element= {<DashBoard/>}/>
-          <Route path='/classes'/>
+          <Route path='/classes' element= {<Classes/>}/>
           <Route path='/assignments'/>
           <Route path='/schedule'/>
           <Route path='/liveroom'/>

@@ -1,6 +1,11 @@
-import { Outlet } from "react-router-dom";
+import { useState } from "react";
+import { Outlet, useNavigate } from "react-router-dom";
 
 function MainLayout(){
+    const navigate = useNavigate();
+
+    const [state, setState] = useState('dashboard');
+
     return(
         <div className="flex min-h-screen">
             <div className="w-1/6 border-r hidden lg:flex flex-col p-5 bg-gray-50">
@@ -22,7 +27,7 @@ function MainLayout(){
                     <p className="text-gray-500 text-sm">GIẢNG DẠY</p>
 
                     <div className="flex flex-col gap-3 mt-4">
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('dashboard'); navigate('dashboard');}} className={state === 'dashboard'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="3" y="3" width="7" height="9" rx="1" />
                                 <rect x="14" y="3" width="7" height="5" rx="1" />
@@ -32,7 +37,7 @@ function MainLayout(){
                             <p className="font-semibold text-sm">Tổng quan</p>
                         </button>
 
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('classes'); navigate('classes');}} className={state === 'classes'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
                                 <circle cx="9" cy="7" r="4" />
@@ -43,7 +48,7 @@ function MainLayout(){
                         </button>
 
 
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('assignment'); navigate('assignment');}} className={state === 'assignment'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M9 11l3 3L22 4" />
                                 <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
@@ -51,7 +56,7 @@ function MainLayout(){
                             <p className="font-semibold text-sm">Bài tập & Duyệt Bài</p>
                         </button>
 
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('review'); navigate('review');}} className={state === 'review'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
@@ -59,7 +64,7 @@ function MainLayout(){
                             <p className="font-semibold text-sm">Ngân hàng đề</p>
                         </button>
 
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('schedule'); navigate('schedule');}} className={state === 'schedule'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
                                 <line x1="16" y1="2" x2="16" y2="6"></line>
@@ -70,7 +75,7 @@ function MainLayout(){
                             <p className="font-semibold text-sm">Lịch dạy</p>
                         </button>
 
-                        <button className="flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl">
+                        <button onClick = {()=>{setState('liveroom'); navigate('liveroom');}} className={state === 'liveroom'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="m22 8-6 4 6 4V8Z"/>
                                 <rect width="14" height="12" x="2" y="6" rx="2" ry="2"/>
@@ -87,7 +92,14 @@ function MainLayout(){
                 <div className="flex w-full border-b">
                     <div className="w-2/6 p-5 pt-2 pb-2">
                         <p className="text-xs text-gray-500">KHÔNG GIAN GIẢNG DẠY</p>
-                        <p className="text-base font-semibold">TỔNG QUAN</p>
+                        <p className="text-base font-semibold">
+                            {state === 'dashboard'?'TỔNG QUAN':''}
+                            {state === 'classes'?'QUẢN LÝ LỚP & NHÓM':''}
+                            {state === 'assignment'?'BÀI TẬP & DUYỆT BÀI':''}
+                            {state === 'review'?'NGÂN HÀNG ĐỀ':''}
+                            {state === 'schedule'?'LỊCH DẠY':''}
+                            {state === 'liveroom'?'PHÒNG HỌC TRỰC TUYẾN':''}
+                        </p>
                     </div>
 
                     <div className="flex items-center gap-3 w-3/6 p-5 pt-2 pb-2">   
