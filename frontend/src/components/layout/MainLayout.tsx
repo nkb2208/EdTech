@@ -89,7 +89,7 @@ function MainLayout(){
 
 
             <div className="w-5/6">
-                <div className="flex w-full border-b">
+                <div className="flex items-center justify-between w-full border-b">
                     <div className="w-2/6 p-5 pt-2 pb-2">
                         <p className="text-xs text-gray-500">KHÔNG GIAN GIẢNG DẠY</p>
                         <p className="text-base font-semibold">
@@ -100,28 +100,6 @@ function MainLayout(){
                             {state === 'schedule'?'LỊCH DẠY':''}
                             {state === 'liveroom'?'PHÒNG HỌC TRỰC TUYẾN':''}
                         </p>
-                    </div>
-
-                    <div className="flex items-center gap-3 w-3/6 p-5 pt-2 pb-2">   
-                        <div className="w-2/4">
-                            <input className="w-full border rounded-xl p-1 pr-2 pl-2" type="text" placeholder="Tìm kiếm lớp học, bài tập..." />
-                        </div>
-
-                        <button className="flex items-center gap-1 justify-center w-1/4 bg-blue-600 p-1 pr-2 pl-2 rounded-sm text-white">
-                            <svg xmlns="http://w3.org" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="12" y1="5" x2="12" y2="19" />
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                            </svg>
-                            Giao bài tập
-                        </button>
-
-                        <button className="flex items-center gap-1 justify-center w-1/4 p-1 pr-2 pl-2 border border-black rounded-sm font-semibold">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="m22 8-6 4 6 4V8Z"/>
-                                <rect width="14" height="12" x="2" y="6" rx="2" ry="2"/>
-                            </svg>
-                            Mở phòng dạy
-                        </button>
                     </div>
 
                     <div className="flex item-center justify-around gap-3 w-1/6 p-5 pt-2 pb-2 border-l">
@@ -143,7 +121,7 @@ function MainLayout(){
                             </svg>
                         </button>
 
-                        <button className="cursor-pointer text-xs bg-black text-white font-semibold pr-3 pl-3 rounded-xl">
+                        <button className="cursor-pointer text-xs bg-black text-white font-semibold p-3 rounded-xl">
                             MA
                         </button>
 

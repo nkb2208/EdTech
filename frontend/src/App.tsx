@@ -6,6 +6,7 @@ import ForgotPwdPage from './features/auth/ForgotPwdPage';
 import MainLayout from './components/layout/MainLayout';
 import DashBoard from './features/teacher/dashboard/DashBoard';
 import Classes from './features/teacher/classes/Classes';
+import Assignment from './features/teacher/assignments/Assignment';
 
 function App() {
   return (
@@ -21,7 +22,7 @@ function App() {
         <Route element= {<MainLayout/>}>
           <Route path='/dashboard' element= {<DashBoard/>}/>
           <Route path='/classes' element= {<Classes/>}/>
-          <Route path='/assignments'/>
+          <Route path='/assignment' element= {<Assignment/>}/>
           <Route path='/schedule'/>
           <Route path='/liveroom'/>
         </Route>
