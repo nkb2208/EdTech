@@ -9,6 +9,8 @@ import Classes from './features/teacher/classes/Classes';
 import Assignment from './features/teacher/assignments/Assignment';
 import QuestionBank from './features/teacher/questionbank/QuestionBank';
 import Schedule from './features/teacher/timetable/Schedule';
+import ListSubmit from './features/teacher/assignments/ListSubmit';
+import Submittion from './features/teacher/assignments/Submittion';
 
 function App() {
   return (
@@ -25,9 +27,9 @@ function App() {
           <Route path='/' element= {<DashBoard/>}/>
           <Route path='/dashboard' element= {<DashBoard/>}/>
           <Route path='/classes' element= {<Classes/>}/>
-          <Route path='/assignment/*' element= {<Assignment/>}>
-              <Route path='list'/>
-          </Route>
+          <Route path='/assignment/' element= {<Assignment/>}/>
+          <Route path='/assignment/list' element= {<ListSubmit/>}/>
+          <Route path='/assignment/list/submition' element= {<Submittion/>}/>
           <Route path='/questionbank' element={<QuestionBank/>}/>
           <Route path='/schedule' element= {<Schedule/>}/>
           <Route path='/liveroom'/>

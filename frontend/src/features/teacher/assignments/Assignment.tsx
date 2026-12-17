@@ -1,4 +1,7 @@
+import {useNavigate } from "react-router-dom";
+
 function Assignment(){
+    const navigate = useNavigate();
     return(
         <div>
             <div className="flex items-center justify-between gap-1">
@@ -36,7 +39,7 @@ function Assignment(){
                     </thead>
 
                     <tbody className="">
-                        <tr className="text-sm border-t hover:bg-gray-50 cursor-pointer">
+                        <tr onClick={()=> {navigate('list')}} className="text-sm border-t hover:bg-gray-50 cursor-pointer">
                             <td className="px-4 py-3">
                                 <p className="text-base font-semibold">Khảo sát hàm số bậc ba</p>
                                 <p className="w-fit bg-gray-100 p-1 pr-2 pl-2 rounded-sm text-xs">Toán 12A1</p>
