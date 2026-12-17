@@ -7,6 +7,8 @@ import MainLayout from './components/layout/MainLayout';
 import DashBoard from './features/teacher/dashboard/DashBoard';
 import Classes from './features/teacher/classes/Classes';
 import Assignment from './features/teacher/assignments/Assignment';
+import QuestionBank from './features/teacher/questionbank/QuestionBank';
+import Schedule from './features/teacher/timetable/Schedule';
 
 function App() {
   return (
@@ -20,10 +22,14 @@ function App() {
         </Route>
 
         <Route element= {<MainLayout/>}>
+          <Route path='/' element= {<DashBoard/>}/>
           <Route path='/dashboard' element= {<DashBoard/>}/>
           <Route path='/classes' element= {<Classes/>}/>
-          <Route path='/assignment' element= {<Assignment/>}/>
-          <Route path='/schedule'/>
+          <Route path='/assignment/*' element= {<Assignment/>}>
+              <Route path='list'/>
+          </Route>
+          <Route path='/questionbank' element={<QuestionBank/>}/>
+          <Route path='/schedule' element= {<Schedule/>}/>
           <Route path='/liveroom'/>
         </Route>
       </Routes>
