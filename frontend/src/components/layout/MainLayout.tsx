@@ -121,7 +121,7 @@ function MainLayout(){
                             </svg>
                         </button>
 
-                        <button className="cursor-pointer text-xs bg-black text-white font-semibold p-3 rounded-xl">
+                        <button onClick={()=>{setState('profile');navigate('/profile')}} className="cursor-pointer text-xs bg-black text-white font-semibold p-3 rounded-xl">
                             MA
                         </button>
 
