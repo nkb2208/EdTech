@@ -11,7 +11,9 @@ import QuestionBank from './features/teacher/questionbank/QuestionBank';
 import Schedule from './features/teacher/timetable/Schedule';
 import ListSubmit from './features/teacher/assignments/ListSubmit';
 import Submittion from './features/teacher/assignments/Submittion';
-import Profile from './features/teacher/profile/Profile';
+import Profile from './features/auth/Profile';
+import MainStudentLayout from './components/layout/MainStudentLayout';
+import DashboardStudent from './features/student/dashboard/DashBoardStudent';
 
 function App() {
   return (
@@ -35,6 +37,20 @@ function App() {
           <Route path='/schedule' element= {<Schedule/>}/>
           <Route path='/liveroom'/>
           <Route path='/profile' element={<Profile/>}/>
+        </Route>
+
+
+        <Route element= {<MainStudentLayout/>}>
+          <Route path='/student' element= {<DashboardStudent/>}/>
+          <Route path='/student/dashboard' element= {<DashboardStudent/>}/>
+          <Route path='/student/classes' />
+          <Route path='/student/assignment/' />
+          <Route path='/student/assignment/list' />
+          <Route path='/student/assignment/list/submition'/>
+          <Route path='/student/questionbank'/>
+          <Route path='/student/schedule'/>
+          <Route path='/student/liveroom'/>
+          <Route path='/profile'/>
         </Route>
       </Routes>
     </BrowserRouter>
