@@ -56,7 +56,7 @@ function MainStudentLayout(){
                             <p className="font-semibold text-sm">Bài tập</p>
                         </button>
 
-                        <button onClick = {()=>{setState('questionbank'); navigate('/student/questionbank');}} className={state === 'questionbank'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
+                        <button onClick = {()=>{setState('submittion'); navigate('/student/submittion');}} className={state === 'submittion'?'flex items-center gap-2 cursor-pointer bg-gray-200 p-2 pr-4 pl-4 rounded-xl':"flex items-center gap-2 cursor-pointer hover:bg-gray-200 p-2 pr-4 pl-4 rounded-xl"}>
                             <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
@@ -96,7 +96,7 @@ function MainStudentLayout(){
                             {state === 'dashboard'?'TỔNG QUAN':''}
                             {state === 'classes'?'LỚP HỌC CỦA TÔI':''}
                             {state === 'assignment'?'BÀI TẬP':''}
-                            {state === 'questionbank'?'KẾT QUẢ & LỖI SAI AI':''}
+                            {state === 'submittion'?'KẾT QUẢ & LỖI SAI AI':''}
                             {state === 'schedule'?'THỜI KHÓA BIỂU':''}
                             {state === 'liveroom'?'PHÒNG HỌC TRỰC TUYẾN':''}
                         </p>

@@ -17,6 +17,7 @@ import DashboardStudent from './features/student/dashboard/DashBoardStudent';
 import StudentClass from './features/student/classes/StudentClass';
 import StudentAssignment from './features/student/assignment/StudentAssignment';
 import StudentSchedule from './features/student/schedule/StudentSchedule';
+import StudentSubmittion from './features/student/submittion/StudentSubmittion';
 
 function App() {
   return (
@@ -49,8 +50,8 @@ function App() {
           <Route path='/student/classes' element= {<StudentClass/>}/>
           <Route path='/student/assignment/' element={<StudentAssignment/>}/>
           <Route path='/student/assignment/list' />
-          <Route path='/student/assignment/list/submition'/>
-          <Route path='/student/questionbank'/>
+          <Route path='/student/assignment/list/'/>
+          <Route path='/student/submittion' element= {<StudentSubmittion/>}/>
           <Route path='/student/schedule' element = {<StudentSchedule/>}/>
           <Route path='/student/liveroom'/>
           <Route path='/profile'/>
