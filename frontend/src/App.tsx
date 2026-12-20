@@ -16,6 +16,7 @@ import MainStudentLayout from './components/layout/MainStudentLayout';
 import DashboardStudent from './features/student/dashboard/DashBoardStudent';
 import StudentClass from './features/student/classes/StudentClass';
 import StudentAssignment from './features/student/assignment/StudentAssignment';
+import StudentSchedule from './features/student/schedule/StudentSchedule';
 
 function App() {
   return (
@@ -50,7 +51,7 @@ function App() {
           <Route path='/student/assignment/list' />
           <Route path='/student/assignment/list/submition'/>
           <Route path='/student/questionbank'/>
-          <Route path='/student/schedule'/>
+          <Route path='/student/schedule' element = {<StudentSchedule/>}/>
           <Route path='/student/liveroom'/>
           <Route path='/profile'/>
         </Route>
