@@ -1,1 +1,0 @@
-export const JWT_SECRET = "if-at-first-you-dont-success-Just-try-again"
