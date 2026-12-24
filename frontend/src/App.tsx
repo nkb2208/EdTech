@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useAuthStore } from './stores/auth.store';
 import LoginPage from './features/auth/LoginPage';
 import RegisterPage from './features/auth/RegisterPage';
 import AuthLayout from './components/layout/AuthLayout';
@@ -20,6 +22,12 @@ import StudentSchedule from './features/student/schedule/StudentSchedule';
 import StudentSubmittion from './features/student/submittion/StudentSubmittion';
 
 function App() {
+  const initAuth = useAuthStore((state) => state.initAuth);
+
+  useEffect(() => {
+    void initAuth();
+  }, [initAuth]);
+
   return (
     <BrowserRouter>
       {/* Auth */}

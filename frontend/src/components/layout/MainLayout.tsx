@@ -1,10 +1,17 @@
 import { useState } from "react";
 import { Outlet, useNavigate } from "react-router-dom";
+import { useAuthStore } from "../../stores/auth.store";
 
 function MainLayout(){
     const navigate = useNavigate();
+    const logout = useAuthStore((s) => s.logout);
 
     const [state, setState] = useState('dashboard');
+
+    const handleLogout = () => {
+        logout();
+        navigate('/login', { replace: true });
+    };
 
     return(
         <div className="flex min-h-screen">
@@ -125,7 +132,7 @@ function MainLayout(){
                             MA
                         </button>
 
-                        <button className="cursor-pointer">
+                        <button onClick={handleLogout} className="cursor-pointer">
                             <svg className="hover:text-red-500" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Log out">
                                 <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
                                 <polyline points="16 17 21 12 16 7" />
