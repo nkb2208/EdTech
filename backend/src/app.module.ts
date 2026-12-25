@@ -12,9 +12,10 @@ import { AuthModule } from './auth/auth.module';
       isGlobal: true,
     }),
     MongooseModule.forRootAsync({
+      imports: [ConfigModule],
       inject: [ConfigService],
-      useFactory: (configService: ConfigService) => ({
-        uri: configService.getOrThrow<string>('MONGODB_URI'),
+      useFactory: async (configService: ConfigService) => ({
+        uri: configService.get('MONGODB_URI'),
       }),
     }),
     UsersModule,
