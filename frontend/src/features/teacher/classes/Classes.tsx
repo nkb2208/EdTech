@@ -1,4 +1,11 @@
+import { useState } from "react"
+import ClassesFormModal from "./ClassesFormModal"
+
 function Classes(){
+    const [isOpen, setIsOpenModal] = useState(false);
+
+
+
     return(
         <div>
             <div className="flex flex-col gap-1">
@@ -61,7 +68,7 @@ function Classes(){
                     </div>
                 </div>
 
-                <button className="flex flex-col gap-3 items-center justify-center cursor-pointer w-1/2 border border-dashed hover:border-gray-400 rounded-sm p-5">
+                <button onClick={()=> setIsOpenModal(true)} className="flex flex-col gap-3 items-center justify-center cursor-pointer w-1/2 border border-dashed hover:border-gray-400 rounded-sm p-5">
                     <div className="border hover:border-gray-500 rounded-sm p-3">
                         <svg className="text-gray-300 hover:text-gray-500" xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <line x1="12" y1="5" x2="12" y2="19" />
@@ -71,9 +78,10 @@ function Classes(){
 
                     <p>Tạo lớp học mới</p>
                 </button>
-
-                
             </div>
+
+            {/* Modal */}
+            <ClassesFormModal isOpen={isOpen} onClose={()=>setIsOpenModal(false)}/>
         </div>
     )
 }

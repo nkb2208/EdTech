@@ -12,7 +12,7 @@ import Assignment from './features/teacher/assignments/Assignment';
 import QuestionBank from './features/teacher/questionbank/QuestionBank';
 import Schedule from './features/teacher/timetable/Schedule';
 import ListSubmit from './features/teacher/assignments/ListSubmit';
-import Submittion from './features/teacher/assignments/Submittion';
+import Submittion from './features/teacher/assignments/Submission';
 import Profile from './features/auth/Profile';
 import MainStudentLayout from './components/layout/MainStudentLayout';
 import DashboardStudent from './features/student/dashboard/DashBoardStudent';
