@@ -6,8 +6,8 @@ import { AppService } from './app.service';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
 import { ClassesModule } from './classes/classes.module';
-import { AssignmentController } from './assignment/assignment.controller';
 import { AssignmentModule } from './assignment/assignment.module';
+import { SubmissionModule } from './submission/submission.module';
 
 @Module({
   imports: [
@@ -17,14 +17,15 @@ import { AssignmentModule } from './assignment/assignment.module';
     MongooseModule.forRootAsync({
       imports: [ConfigModule],
       inject: [ConfigService],
-      useFactory: async (configService: ConfigService) => ({
-        uri: configService.get('MONGODB_URI'),
+      useFactory: (configService: ConfigService) => ({
+        uri: configService.getOrThrow<string>('MONGODB_URI'),
       }),
     }),
     UsersModule,
     AuthModule,
     ClassesModule,
     AssignmentModule,
+    SubmissionModule,
   ],
   controllers: [AppController],
   providers: [AppService],
