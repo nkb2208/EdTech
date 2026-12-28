@@ -9,6 +9,7 @@ import { ClassesModule } from './classes/classes.module';
 import { AssignmentModule } from './assignment/assignment.module';
 import { SubmissionModule } from './submission/submission.module';
 import { SchedulesModule } from './schedules/schedules.module';
+import { QuestionSetsModule } from './question_sets/question_sets.module';
 
 @Module({
   imports: [
@@ -28,6 +29,7 @@ import { SchedulesModule } from './schedules/schedules.module';
     AssignmentModule,
     SubmissionModule,
     SchedulesModule,
+    QuestionSetsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
