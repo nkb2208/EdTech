@@ -8,6 +8,7 @@ import { AuthModule } from './auth/auth.module';
 import { ClassesModule } from './classes/classes.module';
 import { AssignmentModule } from './assignment/assignment.module';
 import { SubmissionModule } from './submission/submission.module';
+import { SchedulesModule } from './schedules/schedules.module';
 
 @Module({
   imports: [
@@ -26,6 +27,7 @@ import { SubmissionModule } from './submission/submission.module';
     ClassesModule,
     AssignmentModule,
     SubmissionModule,
+    SchedulesModule,
   ],
   controllers: [AppController],
   providers: [AppService],
