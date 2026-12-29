@@ -1,7 +1,12 @@
 import {useNavigate } from "react-router-dom";
+import AddAssignmentModal from "./AddAssignmentModal";
+import { useState } from "react";
 
 function Assignment(){
     const navigate = useNavigate();
+
+    const [isOpenAdd, setIsOpenAdd] = useState(false);
+
     return(
         <div>
             <div className="flex items-center justify-between gap-1">
@@ -11,7 +16,7 @@ function Assignment(){
                     <p className="text-sm text-gray-500">Tự động phân tích, chấm điểm và phản hồi bài làm.</p>
                 </div>
 
-                <button className="cursor-pointer flex items-center gap-1 justify-center bg-blue-600 p-1 pr-2 pl-2 rounded-sm text-white">
+                <button onClick={()=> setIsOpenAdd(true)} className="cursor-pointer flex items-center gap-1 justify-center bg-blue-600 p-1 pr-2 pl-2 rounded-sm text-white">
                     <svg xmlns="http://w3.org" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <line x1="12" y1="5" x2="12" y2="19" />
                         <line x1="5" y1="12" x2="19" y2="12" />
@@ -98,6 +103,9 @@ function Assignment(){
                     </tbody>
                 </table>
             </div>
+
+            {/* Modal */}
+            <AddAssignmentModal isOpen={isOpenAdd} onClose={()=> setIsOpenAdd(false)}/>
         </div>
     );
 }
