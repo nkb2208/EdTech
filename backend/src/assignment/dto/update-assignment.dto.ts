@@ -45,6 +45,10 @@ export class UpdateAssignmentDto {
   score?: number;
 
   @IsOptional()
+  @IsMongoId()
+  questionSetId?: string;
+
+  @IsOptional()
   @IsArray()
   @ValidateNested({ each: true })
   @Type(() => FileAttachmentDto)

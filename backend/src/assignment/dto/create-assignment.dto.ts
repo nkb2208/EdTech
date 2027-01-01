@@ -71,6 +71,10 @@ export class CreateAssignmentDto {
   score?: number;
 
   @IsOptional()
+  @IsMongoId()
+  questionSetId?: string;
+
+  @IsOptional()
   @IsArray()
   @ValidateNested({ each: true })
   @Type(() => FileAttachmentDto)

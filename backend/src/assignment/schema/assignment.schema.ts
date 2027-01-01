@@ -67,6 +67,13 @@ export class Assignment {
   @Prop({ type: Number, default: 10, min: 1 })
   score: number;
 
+  @Prop({
+    type: MongooseSchema.Types.ObjectId,
+    ref: 'QuestionSets',
+    index: true,
+  })
+  questionSetId?: Types.ObjectId;
+
   @Prop({ type: [FileAttachment], default: [] })
   questionFiles: FileAttachment[];
 

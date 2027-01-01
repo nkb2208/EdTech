@@ -10,6 +10,7 @@ import { AssignmentModule } from './assignment/assignment.module';
 import { SubmissionModule } from './submission/submission.module';
 import { SchedulesModule } from './schedules/schedules.module';
 import { QuestionSetsModule } from './question_sets/question_sets.module';
+import { UploadsModule } from './uploads/uploads.module';
 
 @Module({
   imports: [
@@ -30,6 +31,7 @@ import { QuestionSetsModule } from './question_sets/question_sets.module';
     SubmissionModule,
     SchedulesModule,
     QuestionSetsModule,
+    UploadsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
